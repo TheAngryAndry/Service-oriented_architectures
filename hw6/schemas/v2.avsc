@@ -1,0 +1,76 @@
+{
+  "type": "record",
+  "name": "WarehouseEvent",
+  "fields": [
+    {
+      "name": "event_id",
+      "type": "string"
+    },
+    {
+      "name": "event_type",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "long"
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "zone_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "to_zone",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "order_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "quantity",
+      "type": "long",
+      "default": 0
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "name": "Line",
+          "type": "record",
+          "fields": [
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "zone_id",
+              "type": "string"
+            },
+            {
+              "name": "quantity",
+              "type": "long"
+            }
+          ]
+        }
+      },
+      "default": []
+    },
+    {
+      "name": "supplier_id",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null
+    }
+  ]
+}

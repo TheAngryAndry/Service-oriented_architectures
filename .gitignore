@@ -34,3 +34,7 @@
 .DS_Store
 
 !/hw5/
+
+!/hw6/
+/hw6/assignment.md
+/hw6/docker-compose.override.yml

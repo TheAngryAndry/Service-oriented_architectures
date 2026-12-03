@@ -1,5 +1,7 @@
 # Сервис-ориентированные архитектуры
 
+[ДЗ6. Smart Warehouse — Rust, Kafka, Cassandra и консольный E2E](hw6/README.md).
+
 [ДЗ5: Online Cinema — Rust, Kafka, ClickHouse, PostgreSQL, Grafana, S3](hw5/README.md).
 
 [Notification Platform: требования, архитектурные решения и RFC гарантированной доставки](hw4/README.md).

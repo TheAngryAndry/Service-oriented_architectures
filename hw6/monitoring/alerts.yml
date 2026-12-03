@@ -1,0 +1,6 @@
+groups:
+  - name: warehouse
+    rules:
+      - alert: WarehouseConsumerBehind
+        expr: consumer_lag{job="lag-observer"} > 5
+        for: 4s
